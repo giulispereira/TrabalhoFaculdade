@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "ano_publicacao": 1997,
+        "preco": 55.0,
+        "autor_id": 1
+    },
+    {
+        "id": 2,
+        "titulo": "A sociedade do Anel",
+        "ano_publicacao": 1954,
+        "preco": 49.78,
+        "autor_id": 2
+    }
+]
